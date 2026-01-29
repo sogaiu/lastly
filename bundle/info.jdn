@@ -1,0 +1,25 @@
+{:name "lastly"
+ :url "https://github.com/sogaiu/lastly"
+ :repo "git+https://github.com/sogaiu/lastly"
+
+ :vendored
+ [{:name "some-bundle-bits"
+   :url "https://github.com/sogaiu/some-bundle-bits"
+   :tag "7ddb7ec53a6eb8c81b0c22bb7710a01fff57a759"
+   :paths [["sbb.janet" "bundle/"]]}
+  {:name "dalimit"
+   :url "https://github.com/sogaiu/dalimit"
+   :tag "b2491b0a7f58a7b32d7ea138dd1331c50cdee879"
+   :paths [["dalimit.janet" "src/"]]}
+  {:name "jell"
+   :url "https://github.com/sogaiu/jell"
+   :tag "7eea04a6e54bb7c99052262d9ebe6111633e7382"
+   :paths [["jell" "bin/"]]}
+  {:name "niche"
+   :url "https://github.com/sogaiu/niche"
+   :tag "3f744cfb02b472971f82e78f16a027908a4bd717"
+   :paths [["niche.janet" "bin/"]]}]
+
+ :sources
+ [{:items ["lastly.janet"]}]}
+
